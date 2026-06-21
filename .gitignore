@@ -1,0 +1,14 @@
+# Python / Local settings
+ytm_token.txt
+@Resources/Variables.inc
+@Resources/cover.jpg
+
+# Python cache files
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# OS specific files
+.DS_Store
+Thumbs.db
