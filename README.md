@@ -1,5 +1,7 @@
 # YTMDesktopPlayer (Rainmeter Skin)
 
+![Preview](preview.png)
+
 YouTube Music Desktop App (YTMDesktop) の再生情報を Rainmeter 上にリアルタイムで同期し、操作も行えるスキンです。
 
 ---
